@@ -43,7 +43,7 @@ cp .env.example .env
 php artisan key:generate
 touch database/database.sqlite
 php artisan migrate --seed
-php artisan serve --port=8002
+php artisan serve
 ```
 
 ### フロントエンド（helpdesk-app）
@@ -51,7 +51,7 @@ php artisan serve --port=8002
 ```bash
 cd helpdesk-app
 npm install
-cp .env.example .env   # VITE_API_BASE_URL=http://localhost:8002
+cp .env.example .env   # VITE_API_BASE_URL=http://localhost:8000
 npm run dev
 ```
 
